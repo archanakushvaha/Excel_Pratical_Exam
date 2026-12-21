@@ -32,7 +32,7 @@ Pivot_Tables: Summary tables analyzing survival rates, class distribution, embar
 
 Dashboard: Interactive dashboard featuring KPI cards, charts, and slicers for dynamic filtering.
 
-Documentation: In-sheet summary of cleaning steps, formulas used, and dashboard instructions.
+Slicer : Quickly filter data in a table.
 
 ### Tasks Completed
 
